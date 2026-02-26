@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Cotizador de Envío</title>
+  <style>
+    body { font-family: Arial; padding: 20px; }
+    .recuadro { border: 2px solid #333; border-collapse: collapse; padding: 15px; max-width: 400px; background: #f9f9f9; }
+    .recuadro th, .recuadro td { border: 1px solid #333; padding: 8px; text-align: left; }
+    input, button { margin: 5px 0; display: block; }
+    #resultado { margin-top: 15px; display: none; }
+    #resultado.visible { display: block; }
+  </style>
+</head>
+<body>
+  <form id="form">
+  <table class="recuadro">
+  <tr><th colspan="2">Cotizador de Envío</th></tr>
+  <tr><td><label>Nombre *</label></td><td><input type="text" id="nombre"></td></tr>
+  <tr><td><label>Peso (kg) *</label></td><td><input type="number" id="peso" step="0.01"></td></tr>
+  <tr><td><label>Distancia (km) *</label></td><td><input type="number" id="distancia"></td></tr>
+  <tr><td><label>Código descuento (opcional)</label></td><td><input type="text" id="codigo"></td></tr>
+  <tr><td colspan="2"><button type="submit">Calcular</button></td></tr>
+  </table>
+  </form>
+  <div id="resultado">
+  <table class="recuadro">
+  <tr><th colspan="2">Resultado</th></tr>
+  <tr><td colspan="2"><p id="out"></p></td></tr>
+  </table>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
